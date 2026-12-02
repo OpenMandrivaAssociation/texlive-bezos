@@ -6,10 +6,10 @@
 # catalog-version undef
 Name:		texlive-bezos
 Version:	20190228
-Release:	2
+Release:	3
 Summary:	Packages by Javier Bezos
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/latex/contrib/bezos
+URL:		https://tug.org/texlive/
 License:	LPPL
 Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/bezos.tar.xz
 Source1:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/bezos.doc.tar.xz
